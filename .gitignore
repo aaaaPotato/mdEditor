@@ -1,0 +1,58 @@
+# 屏蔽虚拟环境及常见无关文件
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv/
+.env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 构建与发布
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+pip-delete-this-directory.txt
+
+# 测试与覆盖
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# 静态数据库 / 本地配置
+db.sqlite3
+local_settings.py
+
+# 类型检查 / 工具缓存
+.mypy_cache/
+.pyre/
+.typings/
+.pyright/
+
+# 日志与临时文件
+*.log
+logs/
+*.tmp
+*.swp
+*~
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# 可选：Node / 前端依赖（如项目中没有可删）
+node_modules/
